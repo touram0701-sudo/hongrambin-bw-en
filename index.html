@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rambin Hong · Portfolio</title>
+<meta name="description" content="Portfolio of Rambin Hong, a travel and content planner: the Jejueo webzines Hayeong Goraboge and Honjeo! Jeju, the Manwon Jeju meal map, the Kensington Hyodo Shop campaign and a Korea Economic Daily feature.">
+<meta property="og:title" content="Rambin Hong · Portfolio">
+<meta property="og:description" content="I’m Rambin Hong, a planner who uses AI to work faster and data to find opportunities.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hongrambin-bw-en.vercel.app/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="First screen of Rambin Hong’s portfolio">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="ko" href="https://hongrambin-bw.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23111111'/%3E%3Ctext x='32' y='43' font-size='30' font-weight='900' text-anchor='middle' font-family='sans-serif' fill='%23fff'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+/* VOICE   personal homepage for a job seeker, built on the exact look of the reference page the user picked
+   IDEA    a personal-brand landing page: light hero, black and white only, the article and webzines up front as proof
+   PICTURE the user's ID photo cut out on a light grey circle; clean cover shots of the webzines and the hackathon deck
+   COLOUR  black and white, no company colours: ink #111 (main, emphasis, buttons), white (points on dark), greys #F5F5F5 / #E5E5E5 / #666 / #333,
+           highlighter rgba(17,17,17,.13), competency greys #111 / #363636 / #545454 / #737373
+   TYPE    Pretendard where it loads, Noto Sans KR otherwise, 900 for headings
+   LAYOUT  hero text left + photo column right, a contents band, then full-width bands; one column under 760px */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;color-scheme:light}
+:root{--ink:#111111;--canvas:#FFFFFF;--brand:#111111;--point:#FFFFFF;--tint:#F2F2F2;--text:#333333;--soft:#F5F5F5;--mute:#666666;--hairline:#E5E5E5;--mark:rgba(17,17,17,.13);--fs:'Pretendard Variable',Pretendard,'Noto Sans KR',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;--cont:1180px;--sv:96px}
+body{font-family:var(--fs);color:var(--ink);background:var(--canvas);font-weight:400;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+*{word-break:keep-all;overflow-wrap:break-word}
+img{max-width:100%;height:auto;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+em{font-style:normal}
+button{font:inherit;color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.container{max-width:var(--cont);margin:0 auto;padding:0 40px;width:100%}
+section{padding:var(--sv) 0}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--ink);display:inline-block;margin-bottom:16px}
+.eyebrow::before{content:'';display:inline-block;width:20px;height:2px;background:var(--ink);vertical-align:middle;margin-right:8px}
+.sec-title{font-size:clamp(30px,4vw,46px);font-weight:900;line-height:1.05;letter-spacing:-.02em;margin-bottom:16px}
+.sec-title em{color:var(--ink);background:linear-gradient(transparent 62%,var(--mark) 62%)}
+.sec-head{max-width:720px;margin:0 auto 48px;text-align:center}
+.sec-head .eyebrow::before{display:none}
+.sec-head .eyebrow{background:var(--brand);color:#fff;padding:5px 12px;border-radius:999px;font-weight:900}
+.group-label{display:inline-block;background:var(--ink);color:var(--point);font-size:13px;font-weight:900;padding:7px 16px;border-radius:999px;margin-bottom:18px}
+.sec-lead{color:var(--mute);font-size:16px}
+.bar-title{border-left:4px solid var(--brand);padding-left:14px;font-weight:900;font-size:20px;line-height:1.3}
+
+/* NAV */
+#main-nav{position:fixed;top:0;left:0;right:0;z-index:330;padding:18px 40px;display:flex;align-items:center;justify-content:space-between;transition:background .25s,border-color .25s;border-bottom:1px solid transparent}
+#main-nav.scrolled{background:rgba(255,255,255,.95);border-bottom-color:var(--hairline);box-shadow:0 4px 18px rgba(17,17,17,.06)}
+.nav-logo{font-size:16px;font-weight:900;color:var(--ink);letter-spacing:-.02em}
+.nav-logo span{color:var(--brand)}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{color:var(--text);font-size:14px;font-weight:700;transition:color .2s}
+.nav-links a:hover{color:var(--ink);text-decoration:underline;text-decoration-color:var(--brand);text-decoration-thickness:3px;text-underline-offset:6px}
+.nav-links a.nav-cta:hover{text-decoration:none;opacity:.88}
+.nav-cta{background:var(--brand)!important;color:#fff!important;padding:11px 22px;border-radius:999px;font-weight:900!important;white-space:nowrap}
+.nav-burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;position:relative;z-index:340}
+.nav-burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px auto;transition:transform .25s,opacity .2s}
+.nav-burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-burger.open span:nth-child(2){opacity:0}
+.nav-burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.drawer{position:fixed;inset:0;background:#fff;z-index:310;display:flex;flex-direction:column;justify-content:center;gap:8px;padding:0 40px;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.drawer.open{opacity:1;visibility:visible}
+.drawer a{color:var(--ink);font-size:20px;font-weight:700;padding:14px 0;border-bottom:1px solid var(--hairline)}
+.drawer a:last-child{border-bottom:0;margin-top:14px;padding:14px 0;text-align:center;border-radius:999px;background:var(--brand);color:#fff}
+
+/* HERO */
+#hero{background:radial-gradient(520px 520px at 84% 36%,rgba(17,17,17,.05),transparent 70%),linear-gradient(180deg,#F6F6F6 0%,#FFFFFF 100%);color:var(--ink);min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:92px 0 28px}
+.hero-inner{max-width:var(--cont);margin:0 auto;width:100%;padding:0 40px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:center}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--hairline);background:#fff;border-radius:999px;padding:7px 15px;color:var(--text);font-size:12px;font-weight:700;letter-spacing:.04em;margin-bottom:18px}
+.hero-eyebrow::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--ink);animation:blink 2.2s infinite;flex:none}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.hero-h1{font-size:clamp(32px,4.4vw,52px);font-weight:400;line-height:1.24;letter-spacing:-.03em;color:#2B2B2E;margin-bottom:18px;word-break:keep-all}
+.hero-h1 b{font-weight:900;color:var(--brand)}
+.hero-h1 em{color:var(--ink);background:linear-gradient(transparent 62%,var(--mark) 62%)}
+.hero-h1 .hl{white-space:normal}
+.hero-sub{font-size:16px;color:var(--text);line-height:1.7;max-width:640px;margin-bottom:18px}
+.hero-sub strong{color:var(--ink);font-weight:800}
+.hero-points{display:flex;flex-direction:column;gap:7px;max-width:640px;margin:0 0 24px}
+.hero-points li{position:relative;padding-left:24px;font-size:15px;color:var(--text);line-height:1.55}
+.hero-points li::before{content:'';position:absolute;left:0;top:11px;width:12px;height:3px;border-radius:2px;background:var(--ink)}
+.hero-points strong{color:var(--ink);font-weight:800}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn-p{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:14px 28px;font-size:15px;font-weight:900;white-space:nowrap;background:var(--brand);color:#fff;transition:opacity .2s}
+.btn-p:hover{opacity:.85}
+.hero-sns{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+.hero-sns b{font-size:11px;font-weight:900;letter-spacing:.14em;color:#8A8A8E;margin-right:4px}
+.hero-sns a{font-size:13px;font-weight:700;color:var(--ink);background:#fff;border:1px solid #D9D9DC;border-radius:999px;padding:7px 14px;white-space:nowrap;transition:border-color .2s,background .2s}
+.hero-sns a:hover{border-color:var(--brand);background:var(--tint)}
+.hero-photo{width:100%;aspect-ratio:1/1;object-fit:cover;background:none}
+/* AI TOOLKIT: 첫 화면 아래 한 줄 (밝고 간결하게) */
+.ai-band{width:100%;max-width:var(--cont);margin:30px auto 0;padding:0 40px}
+.ai-card{display:grid;grid-template-columns:190px repeat(4,minmax(0,1fr));background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:0 10px 30px rgba(17,17,17,.06);overflow:hidden}
+.ai-head{padding:16px 18px;background:var(--tint);display:flex;flex-direction:column;justify-content:center;gap:4px}
+.ai-tag{align-self:flex-start;background:var(--brand);color:#fff;font-size:11px;font-weight:900;letter-spacing:.14em;padding:3px 10px;border-radius:999px}
+.ai-title{font-size:16px;font-weight:900;line-height:1.35;color:var(--ink);margin-top:4px}
+.ai-title b{font-size:26px;letter-spacing:-.02em;color:var(--ink);background:linear-gradient(transparent 60%,rgba(17,17,17,.16) 60%)}
+.ai-note{font-size:12px;font-weight:700;color:var(--mute);line-height:1.45}
+.ai-col{padding:16px 18px;border-left:1px solid var(--hairline)}
+.ai-col-t{font-size:13.5px;font-weight:900;color:var(--ink);margin-bottom:6px;white-space:nowrap}
+.ai-tools{font-size:13px;line-height:1.65;color:var(--text)}
+.ai-tools span{white-space:nowrap}
+.ai-tools span:not(:last-child)::after{content:'·';margin-left:6px;color:#B9B9BD}
+.ai-tools .hot{font-weight:900;color:var(--ink);background:linear-gradient(transparent 60%,var(--mark) 60%)}
+
+@media (min-width:901px) and (max-height:820px){
+  #hero{padding:74px 0 14px}
+  .hero-eyebrow{font-size:11.5px;padding:5px 12px;margin-bottom:12px}
+  .hero-h1{font-size:clamp(30px,3.3vw,42px);line-height:1.18;margin-bottom:12px}
+  .hero-sub{font-size:15px;line-height:1.6;margin-bottom:12px}
+  .hero-points{gap:3px;margin-bottom:16px}
+  .hero-points li{font-size:14px;line-height:1.5}
+  .hero-points li::before{top:10px}
+  .btn-p{padding:12px 24px;font-size:14px}
+  .hero-sns{margin-top:10px}
+  .hero-sns a{padding:6px 12px}
+  .hero-inner{grid-template-columns:minmax(0,1fr) 260px}
+  .ai-band{margin-top:16px}
+  .ai-head,.ai-col{padding:12px 16px}
+  .ai-title b{font-size:22px}
+}
+
+/* CONTENTS (목차) */
+#toc{background:#fff;color:var(--ink);border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline);padding:40px 0 44px}
+.toc-head{display:flex;align-items:baseline;gap:12px;margin-bottom:22px}
+.toc-eye{font-size:12px;font-weight:900;letter-spacing:.14em;color:#fff;background:var(--brand);padding:3px 10px;border-radius:999px}
+.toc-note{font-size:13px;color:var(--mute)}
+.toc-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-left:1px solid var(--hairline)}
+.toc-item{display:block;padding:10px 16px 12px;text-align:center;border-right:1px solid var(--hairline);transition:background .2s}
+.toc-item:hover{background:var(--tint)}
+.toc-num{display:block;font-size:clamp(28px,3.2vw,42px);font-weight:900;color:var(--brand);line-height:1.15;letter-spacing:-.02em}
+.toc-num::after{content:'';display:block;width:22px;height:4px;border-radius:2px;background:var(--ink);margin:6px auto 0}
+.toc-name{display:block;font-size:15px;font-weight:900;margin-top:6px}
+.toc-sub{display:block;font-size:12px;font-weight:700;color:var(--mute);margin-top:4px;line-height:1.4}
+
+/* EXPERIENCE MAP (mind map) */
+#about{background:var(--soft)}
+.mindmap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 160px minmax(0,1fr);grid-template-areas:"b1 core b2" "b3 core b4";column-gap:24px;row-gap:48px;align-items:center}
+.mm-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.mm-lines path{fill:none;stroke-linecap:round;opacity:.55}
+.mm-core{grid-area:core;position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.mm-photo{width:176px;height:176px;border-radius:50%;overflow:hidden;border:6px solid var(--brand);background:#fff;box-shadow:0 10px 30px rgba(17,17,17,.12)}
+.mm-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transform:scale(1.12);transform-origin:50% 25%}
+.mm-core strong{font-size:22px;font-weight:900;margin-top:10px}
+.mm-core span{font-size:13px;font-weight:700;color:var(--mute)}
+.mm-sheet{margin-top:10px;display:inline-flex;align-items:center;font-size:13px;font-weight:900;color:var(--ink);background:#fff;border:1.5px solid var(--ink);border-radius:999px;padding:8px 14px;white-space:nowrap;transition:background .2s,border-color .2s}
+.mm-sheet:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+.b1{grid-area:b1}
+.b2{grid-area:b2}
+.b3{grid-area:b3}
+.b4{grid-area:b4}
+.branch{position:relative;display:flex;align-items:center;gap:20px;min-width:0}
+.branch.left{flex-direction:row-reverse}
+.hub{flex:none;width:114px;background:var(--c);color:#fff;border-radius:16px;padding:14px 12px;text-align:center;box-shadow:0 6px 18px rgba(17,17,17,.14)}
+.hub b{display:block;font-size:17px;font-weight:900;line-height:1.25}
+.hub small{display:block;font-size:11.5px;font-weight:700;opacity:.92;margin-top:4px;line-height:1.35}
+.leaves{display:flex;flex-direction:column;gap:8px;min-width:0;flex:1;max-width:340px;align-items:stretch}
+.branch.left .leaves{align-items:stretch}
+.leaf{display:flex;align-items:center;gap:10px;width:100%;padding:8px 10px 8px 8px;border:1.5px solid var(--hairline);border-color:color-mix(in srgb,var(--c) 30%,#fff);border-radius:16px;background:#fff;text-align:left;cursor:pointer;transition:border-color .2s,box-shadow .2s,transform .2s}
+.leaf:hover{border-color:var(--c);box-shadow:0 4px 14px rgba(17,17,17,.1);transform:translateY(-1px)}
+.leaf img,.lt{width:40px;height:40px;border-radius:50%;flex:none;object-fit:cover}
+.lt{display:grid;place-items:center;background:#f1f1f1;background:color-mix(in srgb,var(--c) 14%,#fff);color:var(--c);font-size:11px;font-weight:900;letter-spacing:-.02em}
+.leaf.tool{border-style:dashed;border-color:var(--c)}
+.leaf.tool .lt{background:var(--ink);color:var(--point);font-size:13px}
+.lx{min-width:0;flex:1}
+.li{width:40px;height:40px;border-radius:50%;flex:none;display:grid;place-items:center;background:#F1F1F1;background:color-mix(in srgb,var(--c) 13%,#fff);color:var(--c)}
+.li svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.li-txt{font-size:13px;font-weight:900;letter-spacing:-.02em}
+.lx b{display:block;font-size:14px;font-weight:900;line-height:1.3}
+.lx small{display:block;font-size:12.5px;color:var(--mute);line-height:1.4;margin-top:2px}
+.aw{display:inline-block;font-style:normal;font-size:10.5px;font-weight:900;line-height:1;background:var(--brand);color:#fff;padding:3px 7px;border-radius:999px;margin-left:6px;vertical-align:2px;white-space:nowrap}
+.go{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;font-style:normal;font-size:13px;font-weight:900;background:#F1F1F1;background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--c);transition:background .2s,color .2s}
+.leaf:hover .go{background:var(--c);color:#fff}
+.aw.web{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.lead-aw{display:inline-block;background:var(--brand);color:#fff;font-size:.86em;font-weight:900;padding:0 8px;border-radius:999px}
+.nw{white-space:nowrap}
+.mm-hint{text-align:center;margin-top:28px;font-size:13px;font-weight:700;color:var(--mute)}
+
+/* SNS (dark link cards) */
+#sns{background:var(--canvas)}
+.tool-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tool-card{background:var(--ink);color:#fff;padding:30px 26px;display:flex;flex-direction:column;gap:10px;min-height:250px;border:1px solid var(--ink);transition:border-color .2s,transform .2s}
+.tool-card:hover{border-color:#8A8A8A;transform:translateY(-2px)}
+.tool-kicker{font-size:10px;font-weight:900;letter-spacing:.14em;color:var(--point)}
+.tool-name{font-size:19px;font-weight:900;line-height:1.35;overflow-wrap:anywhere}
+.sns-ava{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--point);background:#fff;margin-bottom:6px}
+.sns-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.sns-top .sns-ava{margin-bottom:0}
+.sns-stat{font-size:12.5px;font-weight:700;color:rgba(255,255,255,.7);white-space:nowrap}
+.sns-stat b{font-size:22px;font-weight:900;color:var(--point);letter-spacing:-.02em;margin-right:5px}
+.sns-ava.book{width:46px;height:64px;border-radius:4px;border:1px solid rgba(255,255,255,.3);background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.45)}
+.sns-handle{font-size:13px;font-weight:700;color:var(--point);overflow-wrap:anywhere}
+.tool-desc{font-size:14px;color:rgba(255,255,255,.72);line-height:1.6;flex:1}
+.tool-go{font-size:13px;font-weight:900;color:var(--point);white-space:nowrap}
+
+/* PROJECTS (card groups) */
+.proj-group+.proj-group{margin-top:56px}
+.books-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.books-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.books-grid.two .book-cover img{aspect-ratio:16/9;object-position:center}
+.cover-btn{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.cover-btn:hover img{opacity:.9}
+button.book-link{background:none;cursor:pointer}
+.book-card{border:1px solid var(--hairline);display:flex;flex-direction:column}
+.book-cover{position:relative;background:var(--soft);padding:34px 22px 18px;text-align:center}
+.book-cover img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border:1px solid var(--hairline)}
+.book-badge{position:absolute;top:0;left:0;background:var(--ink);color:#fff;font-size:10px;font-weight:900;letter-spacing:.1em;padding:5px 10px}
+.book-rank{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.rank-chip{font-size:11px;font-weight:900;background:var(--brand);color:#fff;padding:4px 10px;border-radius:999px}
+.rank-chip.ink{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.book-info{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.book-title{font-size:16px;font-weight:900;line-height:1.4;margin-bottom:8px}
+.book-desc{font-size:13px;color:var(--mute);line-height:1.6;margin-bottom:14px;flex:1}
+.book-links{display:flex;gap:6px;flex-wrap:wrap}
+.book-link{font-size:12px;font-weight:700;border:1px solid var(--ink);border-radius:999px;padding:6px 14px;transition:background .2s,color .2s}
+.book-link:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* CREDS */
+#creds{background:var(--soft)}
+.cred-group.wide{max-width:980px;margin:0 auto}
+.cred-list.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.cred-list.two-col li:nth-last-child(2):nth-child(odd){border-bottom:0}
+.cred-group{background:var(--canvas);padding:36px 32px;border:1px solid var(--hairline)}
+.cred-group h3{margin-bottom:22px}
+.cred-list li{font-size:14px;line-height:1.6;padding:12px 0 12px 18px;border-bottom:1px solid var(--hairline);position:relative}
+.cred-list li:last-child{border-bottom:0}
+.cred-list li::before{content:'';position:absolute;left:0;top:19px;width:7px;height:7px;background:var(--ink)}
+.cred-list strong{font-weight:inherit;background:none}
+
+/* FOOTER (연락처) */
+footer{background:var(--ink);color:#fff;padding:56px 40px 44px;border-top:6px solid var(--ink);text-align:center}
+.ft-logo{font-size:18px;font-weight:900;margin-bottom:20px}
+.ft-logo span{color:rgba(255,255,255,.45)}
+.ft-contact{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
+.ft-chip{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:12px 22px;font-size:16px;font-weight:900;color:#fff;transition:border-color .2s,color .2s}
+.ft-chip:hover{border-color:var(--point);color:var(--point)}
+.ft-chip em{font-style:normal;font-size:11px;font-weight:900;letter-spacing:.12em;color:rgba(255,255,255,.6)}
+.ft-links{display:flex;gap:10px 22px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
+.ft-links a{font-size:13px;font-weight:700;color:rgba(255,255,255,.65)}
+.ft-links a:hover{color:var(--point)}
+.ft-copy{font-size:12px;color:rgba(255,255,255,.45)}
+
+/* SLIDE VIEWER */
+.viewer{position:fixed;inset:0;z-index:400;background:rgba(17,17,17,.97);color:#fff;display:flex;flex-direction:column}
+.viewer[hidden]{display:none}
+.v-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px}
+.v-title{font-size:15px;font-weight:900}
+.v-title span{display:block;font-size:12px;font-weight:700;color:rgba(255,255,255,.6)}
+.v-close{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:none;color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.v-close:hover{border-color:var(--point);color:var(--point)}
+.v-track{flex:1;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.v-track::-webkit-scrollbar{display:none}
+.v-slide{flex:0 0 100%;min-width:0;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px 20px}
+.v-slide img{width:auto;max-width:min(100%,1180px);max-height:calc(100vh - 190px);object-fit:contain;background:#fff}
+.v-slide figcaption{font-size:13px;font-weight:700;color:rgba(255,255,255,.72);margin-top:12px;text-align:center}
+.v-foot{display:flex;align-items:center;justify-content:center;gap:14px;padding:12px 20px 20px}
+.v-count{font-size:13px;font-weight:700;color:rgba(255,255,255,.7);font-variant-numeric:tabular-nums;min-width:64px;text-align:center}
+.v-btn{height:44px;padding:0 22px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font-size:14px;font-weight:900;cursor:pointer;white-space:nowrap}
+.v-btn:hover{border-color:var(--point);color:var(--point)}
+
+/* EXPERIENCE PANEL (경험 정리표: 기록 → 기록가치 → 역량 → 역량가치(활용)) */
+.exp{position:fixed;inset:0;z-index:420;background:rgba(17,17,17,.6);display:flex;align-items:center;justify-content:center;padding:24px}
+.exp[hidden]{display:none}
+.exp-card{position:relative;background:#fff;color:var(--ink);width:min(1060px,100%);max-height:calc(100vh - 48px);overflow:auto;overscroll-behavior:contain;border-top:8px solid var(--c,#111);padding:30px 30px 26px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.exp-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--hairline);background:#fff;font-size:22px;line-height:1;cursor:pointer}
+.exp-close:hover{border-color:var(--c)}
+.exp-top{display:grid;grid-template-columns:230px minmax(0,1fr);gap:24px;align-items:center;margin-bottom:22px;padding-right:40px}
+.exp-top.noimg{grid-template-columns:minmax(0,1fr)}
+.exp-top img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--hairline);border-radius:8px;background:var(--soft)}
+.exp-top img.wide{aspect-ratio:16/9}
+.exp-top img.contain{object-fit:contain;padding:8px;background:#F6F6F6;background:color-mix(in srgb,var(--c) 7%,#fff)}
+.exp-img{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.exp-img::after{content:'Enlarge';position:absolute;right:8px;top:8px;background:rgba(17,17,17,.72);color:#fff;font-size:11px;font-weight:900;padding:3px 9px;border-radius:999px}
+.zoom{position:fixed;inset:0;z-index:450;background:rgba(17,17,17,.9);display:flex;align-items:center;justify-content:center;padding:60px 16px 16px;cursor:zoom-out}
+.zoom[hidden]{display:none}
+.zoom img{max-width:min(100%,1200px);max-height:100%;object-fit:contain;background:#fff;border-radius:6px}
+.zoom-close{position:absolute;top:10px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:none;color:#fff;font-size:24px;line-height:1;cursor:pointer}
+.exp-cat{display:inline-block;background:var(--c);color:#fff;font-size:12px;font-weight:900;padding:4px 12px;border-radius:999px;margin-bottom:10px}
+.exp-title{font-size:26px;font-weight:900;line-height:1.25;letter-spacing:-.02em}
+.exp-meta{font-size:13px;color:var(--mute);margin-top:6px}
+.exp-one{margin-top:12px;background:#F6F6F6;background:color-mix(in srgb,var(--c) 9%,#fff);border-left:4px solid var(--c);color:var(--ink);border-radius:4px 10px 10px 4px;padding:12px 16px;font-size:15px;font-weight:700;line-height:1.6}
+.exp-one b{color:var(--c);font-weight:900}
+.exp-flow{display:grid;grid-template-columns:minmax(0,1fr) 14px minmax(0,1.05fr) 14px minmax(0,1fr) 14px minmax(0,1fr);gap:8px;align-items:stretch}
+.ef-col{border:1px solid var(--hairline);border-radius:10px;overflow:hidden;background:#FCFCFC;min-width:0}
+.ef-col h4{margin:0;padding:9px 12px;background:#ECECEC;font-size:14px;font-weight:900;text-align:center}
+.ef-col.val h4{background:#D9D9D9}
+.ef-col.use h4{background:var(--c);color:#fff}
+.ef-col ul{display:flex;flex-direction:column;gap:8px;padding:12px 12px 14px;font-size:13.5px;line-height:1.55}
+.ef-col li{position:relative;padding-left:12px}
+.ef-col li::before{content:'';position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:#A0A0A0}
+.ef-col.use li{color:var(--c);font-weight:700}
+.ef-col.use li::before{background:var(--c)}
+.ef-col .ef-val li{padding-left:0}
+.ef-col .ef-val li::before{display:none}
+.ef-val b{display:block;font-size:19px;font-weight:900;color:var(--c);line-height:1.25}
+.ef-val span{display:block;font-size:12.5px;color:var(--mute);line-height:1.45}
+.ef-val i{display:inline-block;margin-top:4px;font-style:normal;font-size:10.5px;font-weight:900;color:var(--c);border:1px solid currentColor;border-radius:999px;padding:0 7px}
+.ef-arrow{align-self:center;justify-self:center;width:0;height:0;border-top:9px solid transparent;border-bottom:9px solid transparent;border-left:12px solid var(--brand)}
+.exp-note{margin-top:16px;font-size:12.5px;color:var(--mute)}
+.exp-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.exp-links a,.exp-links button{font-size:13px;font-weight:900;border-radius:999px;padding:11px 18px;border:1px solid var(--ink);background:#fff;cursor:pointer;white-space:nowrap}
+.exp-links .primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.exp-links a:hover,.exp-links button:hover{opacity:.85}
+@media(max-width:900px){
+  .exp-flow{grid-template-columns:minmax(0,1fr);gap:6px}
+  .ef-arrow{border-top:11px solid var(--brand);border-bottom:0;border-left:9px solid transparent;border-right:9px solid transparent}
+}
+
+/* RESPONSIVE */
+@media(max-width:1099px){
+  .mindmap{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"core core" "b1 b2" "b3 b4";row-gap:36px;column-gap:28px;align-items:start}
+  .mm-lines{display:none}
+  .branch,.branch.left{flex-direction:column;align-items:stretch;gap:12px}
+  .hub{width:auto;text-align:left;padding:12px 16px}
+  .hub b{display:inline;font-size:17px}
+  .hub small{display:inline;margin:0 0 0 8px}
+  .leaves,.branch.left .leaves{max-width:none;align-items:stretch;border-left:3px solid var(--c);padding-left:14px;margin-left:14px}
+  .leaf{width:100%}
+}
+@media(max-width:1024px){
+  :root{--sv:64px}
+  .hero-inner{grid-template-columns:minmax(0,1fr) 260px;gap:40px}
+  .toc-item{padding:14px 10px}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tool-grid,.books-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:860px){
+  #main-nav{padding:14px 20px}
+  .nav-links{display:none}
+  .nav-burger{display:block}
+}
+@media(max-width:900px){
+  .ai-card{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ai-head{grid-column:1/-1;flex-direction:row;align-items:center;flex-wrap:wrap;gap:6px 12px}
+  .ai-title{margin-top:0}
+  .ai-col{border-left:0;border-top:1px solid var(--hairline)}
+  .ai-col.c2,.ai-col.c4{border-left:1px solid var(--hairline)}
+}
+@media(max-width:760px){
+  :root{--sv:48px}
+  .container,.hero-inner{padding:0 20px}
+  #hero{padding:96px 0 44px}
+  .hero-inner{grid-template-columns:minmax(0,1fr);gap:36px}
+  .hero-photo-wrap{max-width:none}
+  .hero-photo{display:block;max-width:260px;margin:0 auto}
+  .toc-head{flex-direction:column;gap:2px}
+  .toc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .toc-item{border-bottom:1px solid var(--hairline)}
+  .toc-grid .toc-item:last-child{grid-column:1/-1;border-bottom:0}
+  .cat-grid{grid-template-columns:minmax(0,1fr)}
+  .tool-grid,.books-grid,.books-grid.two{grid-template-columns:minmax(0,1fr)}
+  .mindmap{grid-template-columns:minmax(0,1fr);grid-template-areas:"core" "b1" "b2" "b3" "b4"}
+  .mm-photo{width:140px;height:140px}
+  .hub small{display:block;margin:2px 0 0}
+  .cred-list.two-col{grid-template-columns:minmax(0,1fr)}
+  .cred-list.two-col li:nth-last-child(2):nth-child(odd){border-bottom:1px solid var(--hairline)}
+  .exp{padding:0;align-items:stretch}
+  .exp-card{max-height:none;height:100%;width:100%;padding:24px 20px}
+  .exp-top{grid-template-columns:minmax(0,1fr);padding-right:40px}
+  .exp-img::after{top:auto;bottom:8px}
+  .exp-title{font-size:22px}
+  .tool-card{min-height:0}
+  .btn-p{width:100%}
+  footer{padding:44px 20px 36px}
+  .ft-chip{font-size:15px;padding:11px 18px}
+  .v-slide{padding:4px 10px}
+  /* 모바일 가독성: 글자 키우고 회색 진하게 */
+  :root{--mute:#555555}
+  .hero-sub{color:var(--text)}
+  .hero-h1{font-size:clamp(26px,7.4vw,42px)}
+  .hero-points li{font-size:15px;color:var(--text)}
+  .hero-sns a{font-size:14px;padding:9px 15px}
+  .ai-band{padding:0 20px;margin-top:32px}
+  .ai-card{grid-template-columns:minmax(0,1fr)}
+  .ai-col.c2,.ai-col.c4{border-left:0}
+  .ai-col{padding:14px 18px}
+  .ai-col-t{font-size:15px}
+  .ai-tools{font-size:14.5px;line-height:1.7}
+  .ai-title{font-size:17px}
+  .ai-note{font-size:13px}
+  .toc-name{font-size:16px}
+  .toc-sub{font-size:13px}
+  .trust-note{font-size:15px;line-height:1.65}
+  .cat-head{font-size:15.5px;padding:14px 18px}
+  .cat-item{padding:16px 18px}
+  .cat-item strong{font-size:16px;line-height:1.45}
+  .cat-item small{font-size:14px;line-height:1.6}
+  .cat-go{font-size:13.5px}
+  .ci-thumb{width:50px;height:68px}
+  .sec-lead{line-height:1.7}
+  .mm-core span{font-size:14px}
+  .hub b{font-size:18px}
+  .hub small{font-size:13px}
+  .leaf{padding:9px 12px 9px 9px;gap:12px}
+  .aw{font-size:11px}
+  .leaf img,.lt{width:46px;height:46px}
+  .li{width:44px;height:44px}
+  .li svg{width:22px;height:22px}
+  .lx b{font-size:15.5px;line-height:1.35}
+  .lx small{font-size:13.5px;line-height:1.45;margin-top:2px}
+  .tool-card{padding:26px 22px;gap:12px}
+  .tool-kicker{font-size:12px}
+  .tool-name{font-size:20px}
+  .sns-handle{font-size:14.5px}
+  .tool-desc{font-size:15.5px;line-height:1.7;color:rgba(255,255,255,.84)}
+  .tool-go{font-size:14.5px}
+  .book-badge{font-size:11px}
+  .book-title{font-size:18px}
+  .book-desc{font-size:15px;line-height:1.7}
+  .book-link{font-size:14px;padding:9px 16px}
+  .cred-group{padding:28px 20px}
+  .cred-list li{font-size:15.5px}
+  .ft-links a{font-size:14.5px;color:rgba(255,255,255,.82)}
+  .ft-copy{font-size:13px;color:rgba(255,255,255,.62)}
+  .ft-chip em{font-size:12px}
+  .exp-card{padding:22px 18px 28px}
+  .exp-cat{font-size:13px}
+  .exp-title{font-size:23px}
+  .exp-meta{font-size:14px;line-height:1.55}
+  .exp-one{font-size:16.5px;line-height:1.65}
+  .ef-col h4{font-size:16px;padding:11px 14px}
+  .ef-col ul{font-size:15.5px;line-height:1.7;gap:10px;padding:14px 16px 16px}
+  .ef-col li::before{top:11px}
+  .ef-val b{font-size:23px}
+  .ef-val span{font-size:14.5px;line-height:1.55}
+  .ef-val i{font-size:12px;padding:1px 9px}
+  .exp-note{font-size:14.5px;line-height:1.6}
+  .exp-links{flex-direction:column}
+  .exp-links a,.exp-links button{width:100%;text-align:center;font-size:15px;padding:14px 18px;white-space:normal}
+  .v-slide figcaption{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+/* ENGLISH EDITION: small tweaks for longer English words */
+.hero-h1{font-size:clamp(28px,3.6vw,46px);letter-spacing:-.025em}
+.ai-col-t{white-space:normal}
+.nav-lang{font-size:13px!important;border:1px solid #D9D9DC;border-radius:999px;padding:6px 13px;background:#fff}
+.nav-lang:hover{text-decoration:none!important;border-color:var(--ink)}
+@media (min-width:1100px){.hub{width:144px;padding:14px 10px}.hub b{font-size:15.5px}.branch{gap:16px}}
+@media (min-width:901px) and (max-height:820px){.hero-h1{font-size:clamp(28px,3.1vw,40px)}}
+@media(max-width:760px){.hero-h1{font-size:clamp(24px,6.4vw,36px)}.hero-h1 br{display:none}}
+</style>
+</head>
+<body>
+
+<nav id="main-nav" aria-label="Main menu">
+  <a class="nav-logo" href="#hero">Rambin Hong <span>·</span> <span lang="ko">홍람빈</span></a>
+  <div class="nav-links">
+    <a href="#about">Experience</a>
+    <a href="#sns">Social</a>
+    <a href="#projects">Projects</a>
+    <a class="nav-lang" href="https://hongrambin-bw.vercel.app/" lang="ko" hreflang="ko">한국어</a>
+    <a href="#contact" class="nav-cta">Contact →</a>
+  </div>
+  <button class="nav-burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+</nav>
+<div class="drawer" id="drawer">
+  <a href="#about">Experience</a>
+  <a href="#sns">Social</a>
+  <a href="#projects">Projects</a>
+  <a href="#creds">Credentials</a>
+  <a href="https://hongrambin-bw.vercel.app/" lang="ko" hreflang="ko">한국어 (Korean)</a>
+  <a href="#contact">Contact →</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-eyebrow">Tourism Management major · 48 cities in 18 countries</div>
+      <h1 class="hero-h1">I’m Rambin Hong, a <b>planner</b> <br>who uses <b>AI</b> to work faster <br>and <b>data</b> to find opportunities.</h1>
+      <p class="hero-sub">
+        In 2026 I built three webzines about Jeju and won two Top Excellence Awards.
+      </p>
+      <ul class="hero-points">
+        <li>Recruited 7 interviewees to document <strong>Jejueo</strong>, Jeju’s endangered language, for a webzine and a newspaper feature</li>
+        <li>Built <strong>Honjeo! Jeju</strong>, an English webzine for international visitors, with Claude Code</li>
+        <li>Reached <strong>3.68M views</strong> on one Reel from a 491-follower account, and 7.7M+ views across my channels</li>
+      </ul>
+      <div class="hero-btns">
+        <a class="btn-p" href="#projects">View projects →</a>
+      </div>
+      <div class="hero-sns" aria-label="Social media links">
+        <b>SOCIAL</b>
+        <a href="https://www.instagram.com/korean_with_ram/" target="_blank" rel="noopener">@korean_with_ram</a>
+        <a href="https://www.instagram.com/da._.raming/" target="_blank" rel="noopener">@da._.raming</a>
+        <a href="https://blog.naver.com/touram0701" target="_blank" rel="noopener">Naver Blog</a>
+        <a href="https://brunch.co.kr/@5696c18d0c5f41d" target="_blank" rel="noopener">Brunch</a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <img class="hero-photo" src="img/profile-hero.webp" alt="Rambin Hong" width="640" height="640" decoding="async" fetchpriority="high">
+    </div>
+  </div>
+  <div class="ai-band">
+    <div class="ai-card" role="group" aria-label="22 AI tools I’ve used">
+      <div class="ai-head"><span class="ai-tag">AI TOOLKIT</span><p class="ai-title"><b>22</b> AI tools I’ve used</p><p class="ai-note">No-code, from planning to launch on Vercel</p></div>
+      <div class="ai-col c1"><p class="ai-col-t">🔎 Research · Planning</p><p class="ai-tools"><span class="hot">Claude</span> <span>ChatGPT</span> <span>Gemini</span> <span>NotebookLM</span></p></div>
+      <div class="ai-col c2"><p class="ai-col-t">🎨 Design · Video · Voice</p><p class="ai-tools"><span>Canva</span> <span>Figma</span> <span>Google Flow</span> <span>Google Vids</span> <span>Suno</span> <span>Typecast</span> <span>CLOVA Dubbing</span></p></div>
+      <div class="ai-col c3"><p class="ai-col-t">⚙️ Vibe Coding · Automation</p><p class="ai-tools"><span class="hot">Claude Code</span> <span>Chrome MCP</span> <span>Remotion</span> <span>Apps Script</span> <span>GitHub</span> <span>Vercel</span> <span>Slack bot</span></p></div>
+      <div class="ai-col c4"><p class="ai-col-t">📊 Data · Ads</p><p class="ai-tools"><span>GA4</span> <span>GTM</span> <span>UTM</span> <span>Meta Ads</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTENTS -->
+<section id="toc" aria-labelledby="toc-title">
+  <div class="container">
+    <div class="toc-head"><span class="toc-eye" id="toc-title">CONTENTS</span><span class="toc-note">Jump to a section</span></div>
+    <nav class="toc-grid" aria-label="Contents">
+      <a class="toc-item" href="#about"><span class="toc-num">01</span><span class="toc-name">Experience</span></a>
+      <a class="toc-item" href="#sns"><span class="toc-num">02</span><span class="toc-name">Social</span></a>
+      <a class="toc-item" href="#projects"><span class="toc-num">03</span><span class="toc-name">Projects</span></a>
+      <a class="toc-item" href="#creds"><span class="toc-num">04</span><span class="toc-name">Credentials</span></a>
+      <a class="toc-item" href="#contact"><span class="toc-num">05</span><span class="toc-name">Contact</span></a>
+    </nav>
+  </div>
+</section>
+
+<!-- EXPERIENCE MAP -->
+<section id="about">
+  <div class="container">
+    <div class="sec-head">
+      <div class="eyebrow">EXPERIENCE MAP</div>
+      <h2 class="sec-title"><em>Real-world experience</em></h2>
+      <p class="sec-lead">16 experiences in 4 areas.</p>
+    </div>
+    <div class="mindmap" id="mm">
+      <svg class="mm-lines" aria-hidden="true"></svg>
+      <div class="mm-core">
+        <div class="mm-photo"><img src="img/profile-plain.jpg" alt="Rambin Hong" width="900" height="900" loading="lazy" decoding="async"></div>
+        <strong>Rambin Hong</strong>
+        <span>Tourism Mgmt. · 48 cities, 18 countries</span>
+        <a class="mm-sheet" href="sheet.html" target="_blank" rel="noopener">Full experience sheet ↗</a>
+      </div>
+      <div class="branch left b1" style="--c:#111111">
+        <div class="hub"><b>Planning &amp; Execution</b><small>2 Top Excellence, 1 Grand Prize</small></div>
+        <div class="leaves">
+          <button class="leaf tool" type="button" data-exp="ai"><span class="li li-txt" aria-hidden="true">AI</span><span class="lx"><b>AI Tools</b><small>22 tools, from research to web launch</small></span><i class="go" aria-hidden="true">→</i></button>
+          <button class="leaf" type="button" data-exp="kensington"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span><span class="lx"><b>Kensington Hyodo Shop<em class="aw">Top Excellence</em></b><small>Trip-with-parents campaign · Team lead</small></span><i class="go" aria-hidden="true">→</i></button>
+          <button class="leaf" type="button" data-exp="hayoung"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span><span class="lx"><b>Hayeong Goraboge<em class="aw">Top Excellence</em><em class="aw web">Webzine</em></b><small>Jejueo postcard webzine · English edition</small></span><i class="go" aria-hidden="true">→</i></button>
+          <button class="leaf" type="button" data-exp="lottejtb"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></span><span class="lx"><b>Lotte JTB Employee Benefits<em class="aw">Grand Prize</em></b><small>107-person survey, 14 benefits · Team lead</small></span><i class="go" aria-hidden="true">→</i></button>
+          <button class="leaf" type="button" data-exp="kac"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></span><span class="lx"><b>Korea Airports Corp. Comics<em class="aw">Excellence Award</em></b><small>Fairy-tale comics for 8 regional airports</small></span><i class="go" aria-hidden="true">→</i></button>
+        </div>
+      </div>
+      <div class="branch b2" style="--c:#363636">
+        <div class="hub"><b>Customer Insight</b><small>Ask, then check the data</small></div>
+        <div class="leaves">
+          <button class="leaf" type="button" data-exp="manwon"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span class="lx"><b>Manwon Jeju<em class="aw web">Webzine</em></b><small>Map of 227 budget meals · Team of 3</small></span><i class="go" aria-hidden="true">→</i></button>
+          <button class="leaf" type="button" data-exp="icoos"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="7" width="12" height="13" rx="2"/><path d="M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/><line x1="10" y1="11" x2="10" y2="16"/><line x1="14" y1="11" x2="14" y2="16"/><line x1="8" y1="20" x2="8" y2="22"/><line x1="16" y1="20" x2="16" y2="22"/></svg></span><span class="lx"><b>ICOOS Marketing Crew</b><small>280 seats filled · Guidebooks for 6 countries</small></span><i class="go" aria-hidden="true">→</i></button>
+          <button class="leaf" type="button" data-exp="pretty"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span><span class="lx"><b>FreeT Canada Ambassador<em class="aw">Outstanding</em></b><small>6 carousels for students in Canada</small></span><i class="go" aria-hidden="true">→</i></button>
+          <button class="leaf" type="button" data-exp="wishes"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="lx"><b>Wishes</b><small>+400 followers in a week with Reels</small></span><i class="go" aria-hidden="true">→</i></button>
+        </div>
+      </div>
+      <div class="branch left b3" style="--c:#545454">
+        <div class="hub"><b>Writing</b><small>Complex info, made simple</small></div>
+        <div class="leaves">
+          <button class="leaf" type="button" data-exp="article"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="8" x2="17" y2="8"/><line x1="7" y1="12" x2="11" y2="12"/><line x1="7" y1="16" x2="11" y2="16"/><rect x="14" y="11.5" width="3" height="4.5"/></svg></span><span class="lx"><b>Korea Economic Daily Feature</b><small>Jejueo bookstore interview · Intern reporter</small></span><i class="go" aria-hidden="true">→</i></button>
+          <button class="leaf" type="button" data-exp="naver"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span><span class="lx"><b>NAVER Travel+<em class="aw">Outstanding</em></b><small>Moved from biweekly to weekly posts</small></span><i class="go" aria-hidden="true">→</i></button>
+          <button class="leaf" type="button" data-exp="brunch"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span><span class="lx"><b>Travel Essays on Brunch</b><small>8 essays · Book proposal</small></span><i class="go" aria-hidden="true">→</i></button>
+        </div>
+      </div>
+      <div class="branch b4" style="--c:#737373">
+        <div class="hub"><b>Global Communication</b><small>Work in English, teach Korean</small></div>
+        <div class="leaves">
+          <button class="leaf" type="button" data-exp="honjeo"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span class="lx"><b>Honjeo! Jeju<em class="aw web">Webzine</em></b><small>English webzine · Built with Claude Code</small></span><i class="go" aria-hidden="true">→</i></button>
+          <button class="leaf" type="button" data-exp="vic"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/><line x1="22" y1="10" x2="22" y2="16"/></svg></span><span class="lx"><b>VIC Vancouver</b><small>Led a tour in English · CS diploma</small></span><i class="go" aria-hidden="true">→</i></button>
+          <button class="leaf" type="button" data-exp="ciee"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="lx"><b>CIEE Seoulmate</b><small>Buddy for US exchange students · 2 terms</small></span><i class="go" aria-hidden="true">→</i></button>
+          <button class="leaf" type="button" data-exp="seoulx"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span><span class="lx"><b>Seoul X Seoul Bucket Mate</b><small>9 short videos · 60K+ views</small></span><i class="go" aria-hidden="true">→</i></button>
+          <button class="leaf" type="button" data-exp="teacher"><span class="li" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="13" rx="1.5"/><line x1="12" y1="16" x2="12" y2="18.5"/><line x1="8" y1="21.5" x2="12" y2="18.5"/><line x1="16" y1="21.5" x2="12" y2="18.5"/><line x1="6" y1="8" x2="14" y2="8"/><line x1="6" y1="11.5" x2="11" y2="11.5"/></svg></span><span class="lx"><b>Korean Language Instructor</b><small>AI-built lesson pages · 100 students</small></span><i class="go" aria-hidden="true">→</i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SNS -->
+<section id="sns">
+  <div class="container">
+    <div class="sec-head">
+      <div class="eyebrow">SOCIAL</div>
+      <h2 class="sec-title"><em>Social channels</em> I run</h2>
+      <p class="sec-lead">Travel tips and stories about the people I meet.</p>
+    </div>
+    <div class="tool-grid">
+      <a class="tool-card" href="https://www.instagram.com/korean_with_ram/" target="_blank" rel="noopener">
+        <div class="sns-top"><img class="sns-ava" src="img/ava-korean.jpg" alt="@korean_with_ram profile photo" width="64" height="64" loading="lazy"><span class="sns-stat"><b>5.23M+</b>views</span></div>
+        <div class="tool-kicker">INSTAGRAM · KOREA</div>
+        <div class="tool-name">@korean_with_ram</div>
+        <div class="sns-handle">Ram 람 | Korean</div>
+        <p class="tool-desc">Reels about real Korean people and everyday life.</p>
+        <div class="tool-go">Watch Reels →</div>
+      </a>
+      <a class="tool-card" href="https://www.instagram.com/da._.raming/" target="_blank" rel="noopener">
+        <div class="sns-top"><img class="sns-ava" src="img/ava-raming.jpg" alt="@da._.raming profile photo" width="64" height="64" loading="lazy"><span class="sns-stat"><b>2.36M+</b>views</span></div>
+        <div class="tool-kicker">INSTAGRAM · TRAVEL</div>
+        <div class="tool-name">@da._.raming</div>
+        <div class="sns-handle">Daraming | Travel Guide</div>
+        <p class="tool-desc">Travel tips from a tourism student, covering 48 cities in 18 countries.</p>
+        <div class="tool-go">Watch Reels →</div>
+      </a>
+      <a class="tool-card" href="https://blog.naver.com/touram0701" target="_blank" rel="noopener">
+        <div class="sns-top"><img class="sns-ava" src="img/ava-blog.jpg" alt="Daraming blog profile illustration" width="64" height="64" loading="lazy"><span class="sns-stat"><b>144K</b>visits</span></div>
+        <div class="tool-kicker">NAVER BLOG · IN KOREAN</div>
+        <div class="tool-name">Daraming’s Travel Log</div>
+        <div class="sns-handle">blog.naver.com/touram0701</div>
+        <p class="tool-desc">Practical guides on currency exchange, transport and airports.</p>
+        <div class="tool-go">Visit blog →</div>
+      </a>
+      <a class="tool-card" href="https://brunch.co.kr/@5696c18d0c5f41d" target="_blank" rel="noopener">
+        <div class="sns-top"><img class="sns-ava book" src="img/book-mini.jpg" alt="Cover of the travel essay book Hello, My Travels Are Filled with People" width="46" height="64" loading="lazy"></div>
+        <div class="tool-kicker">BRUNCH · IN KOREAN</div>
+        <div class="tool-name">Ram’s Brunch</div>
+        <div class="sns-handle">Series: “I Remember People, Not Places”</div>
+        <p class="tool-desc">Essays from my book project about people I met in Vancouver and the US. 8 published so far.</p>
+        <div class="tool-go">Read essays →</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="sec-head">
+      <div class="eyebrow">PROJECTS</div>
+      <h2 class="sec-title">Featured Projects<br><em>Two Top Excellence Awards</em></h2>
+    </div>
+    <div class="proj-group">
+      <div class="group-label">Press &amp; Campaign</div>
+      <div class="books-grid two">
+        <div class="book-card">
+          <div class="book-cover"><div class="book-badge">PRESS</div><img src="img/article-cover.jpg" alt="Photo from the article: the Jejueo picture book Madam Seoji and Mr. Bokman" width="800" height="600" loading="lazy" decoding="async"><div class="book-rank"><div class="rank-chip">Korea Economic Daily</div><div class="rank-chip ink">Oct 19, 2026</div></div></div>
+          <div class="book-info">
+            <div class="book-title">Grandmother Told It, Mother Wrote It Down, Granddaughter Passed It On</div>
+            <p class="book-desc">Feature on Another Page, a bookstore in Moseulpo that keeps Jejueo alive. I set up the interview, ran it on site and wrote the story. Shared byline with 4 other intern reporters; in Korean.</p>
+            <div class="book-links"><a class="book-link" href="https://www.hankyung.com/article/202610191003O" target="_blank" rel="noopener">Read article (Korean)</a><button class="book-link" type="button" data-exp="article">Details</button></div>
+          </div>
+        </div>
+        <div class="book-card">
+          <div class="book-cover"><div class="book-badge">AWARD</div><button class="cover-btn" type="button" data-slide="0" aria-label="Open the Hyodo Shop deck"><img src="slides/slide01.jpg" alt="Cover of the Kensington Hyodo Shop deck" width="1280" height="720" loading="lazy" decoding="async"></button><div class="book-rank"><div class="rank-chip">Top Excellence</div><div class="rank-chip ink">Team Lead · PM</div></div></div>
+          <div class="book-info">
+            <div class="book-title">Kensington Hyodo Shop · Trip-with-Parents Campaign</div>
+            <p class="book-desc">A social campaign for a 3-night trip with your parents, built around a menu, an order form and a receipt. I worked through 12 concepts with Claude, merged them into one and planned a route through Hallim, Jungmun and Seogwipo. 2-day K-Tour LX hackathon, team of 3.</p>
+            <div class="book-links"><button class="book-link" type="button" data-slide="0">View deck</button><button class="book-link" type="button" data-exp="kensington">Details</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="proj-group">
+      <div class="group-label">3 Webzines I Built</div>
+      <div class="books-grid">
+      <div class="book-card">
+        <div class="book-cover"><div class="book-badge">AWARD</div><img src="img/hayoung-cover.jpg" alt="Hayeong Goraboge home screen with a postcard envelope" width="800" height="600" loading="lazy" decoding="async"><div class="book-rank"><div class="rank-chip">Top Excellence</div><div class="rank-chip ink">Claude Code</div></div></div>
+        <div class="book-info">
+          <div class="book-title">Hayeong Goraboge · Jejueo Postcard Webzine</div>
+          <p class="book-desc">A postcard webzine that turns everyday Korean into Jejueo. I built the English edition, Honjeo! Jeju, recruited and interviewed 7 people, and gave the final presentation. Top Excellence Award out of 6 teams; 2,965 users, 3x the goal.</p>
+          <div class="book-links"><a class="book-link" href="https://lxwebzine.hankyung.com/2026-1/team1/" target="_blank" rel="noopener">Visit webzine</a><a class="book-link" href="https://www.hankyung.com/article/202610191003O" target="_blank" rel="noopener">Read article (Korean)</a><button class="book-link" type="button" data-exp="hayoung">Details</button></div>
+        </div>
+      </div>
+      <div class="book-card">
+        <div class="book-cover"><div class="book-badge">SOLO</div><img src="img/honjeo-cover.jpg" alt="Honjeo! Jeju home screen: Welcome to Jeju" width="800" height="600" loading="lazy" decoding="async"><div class="book-rank"><div class="rank-chip">Built Solo</div><div class="rank-chip ink">Claude Code</div></div></div>
+        <div class="book-info">
+          <div class="book-title">Honjeo! Jeju · English Webzine for Visitors</div>
+          <p class="book-desc">An English webzine that adds Jejueo phrases to K-drama, K-pop and K-beauty routes. Built solo with Claude Code; 286 global users, 2.9x the goal of 100.</p>
+          <div class="book-links"><a class="book-link" href="https://lxwebzine.hankyung.com/2026-1/team1/en/" target="_blank" rel="noopener">Visit webzine</a><button class="book-link" type="button" data-exp="honjeo">Details</button></div>
+        </div>
+      </div>
+      <div class="book-card">
+        <div class="book-cover"><div class="book-badge">DATA</div><img src="img/manwon-cover.jpg" alt="Manwon Jeju home screen: a meal on a ₩10,000 bill" width="800" height="600" loading="lazy" decoding="async"><div class="book-rank"><div class="rank-chip">227 places</div><div class="rank-chip">+28% visit rate</div></div></div>
+        <div class="book-info">
+          <div class="book-title">Manwon Jeju · ₩10,000 Meal Map</div>
+          <p class="book-desc">Jeju has a reputation for being expensive, but 6 price reports showed meal prices rose only 2.2% in a year. We mapped 227 places serving meals for ₩10,000 or less, picked from Kakao Map reviews, and raised the visit rate 28% with Reels. Jeju tourism data competition, team of 3.</p>
+          <div class="book-links"><a class="book-link" href="https://jaehyunsong77.github.io/manwon-jeju/" target="_blank" rel="noopener">Visit webzine</a><button class="book-link" type="button" data-exp="manwon">Details</button></div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CREDS -->
+<section id="creds">
+  <div class="container">
+    <div class="sec-head">
+      <div class="eyebrow">CREDENTIALS</div>
+      <h2 class="sec-title">Credentials &amp; <em>Education</em></h2>
+    </div>
+    <div class="cred-group wide">
+      <ul class="cred-list two-col">
+        <li>Shinhan University, Department of Global Tourism Management</li>
+        <li><strong>Customer Service Professional Diploma</strong>, VIC Vancouver (Oct 2025)</li>
+        <li><strong>Overseas Tour Conductor License</strong> (Jul 2026)</li>
+        <li><strong>ADsP</strong>, Advanced Data Analytics Semi-Professional (Mar 2026)</li>
+        <li>Hankyung.com &amp; E-Land K-Tour LX Content Marketing Program, Cohort 1 (Aug–Nov 2026)</li>
+        <li>Korean Language Teacher Certificate, Level 2 (in progress)</li>
+        <li>Korean History Proficiency Test, Level 1 (Dec 2022)</li>
+        <li>CS Service Communication, Level 1 (Oct 2023)</li>
+        <li>Brand Marketer, PR Strategy Specialist and Content Planning Manager, Level 1 (Nov 2023)</li>
+        <li>Vocational Counselor, Level 2 (Nov 2022)</li>
+        <li>Korea Tourism Organization, Travel Industry DX Program for University Students (Dec 2023)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="ft-logo">Rambin Hong <span>·</span> <span lang="ko">홍람빈</span></div>
+  <div class="ft-contact">
+    <a class="ft-chip" href="mailto:touram0701@naver.com"><em>E-MAIL</em>touram0701@naver.com</a>
+    <a class="ft-chip" href="tel:+821080403609"><em>PHONE</em>+82 10-8040-3609</a>
+  </div>
+  <div class="ft-links">
+    <a href="https://www.instagram.com/korean_with_ram/" target="_blank" rel="noopener">@korean_with_ram</a>
+    <a href="https://www.instagram.com/da._.raming/" target="_blank" rel="noopener">@da._.raming</a>
+    <a href="https://blog.naver.com/touram0701" target="_blank" rel="noopener">Naver Blog</a>
+    <a href="https://brunch.co.kr/@5696c18d0c5f41d" target="_blank" rel="noopener">Brunch</a>
+    <a href="https://hongrambin-bw.vercel.app/" lang="ko" hreflang="ko">한국어 버전</a>
+  </div>
+  <div class="ft-copy">© 2026 Rambin Hong</div>
+</footer>
+
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="v-title" hidden>
+  <div class="v-head">
+    <div class="v-title" id="v-title">Kensington Hyodo Shop<span>K-Tour LX Ideathon · Top Excellence Award · Team of 3 · In Korean</span></div>
+    <button class="v-close" id="v-close" type="button" aria-label="Close deck">×</button>
+  </div>
+  <div class="v-track" id="v-track" tabindex="-1"></div>
+  <div class="v-foot">
+    <button class="v-btn" id="v-prev" type="button">← Prev</button>
+    <span class="v-count" id="v-count" aria-live="polite">1 / 16</span>
+    <button class="v-btn" id="v-next" type="button">Next →</button>
+  </div>
+</div>
+
+<div class="exp" id="exp" role="dialog" aria-modal="true" aria-labelledby="exp-title" hidden>
+  <div class="exp-card" id="exp-card">
+    <button class="exp-close" id="exp-close" type="button" aria-label="Close">×</button>
+    <div id="exp-body"></div>
+  </div>
+</div>
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Enlarged photo" hidden>
+  <button class="zoom-close" id="zoom-close" type="button" aria-label="Close">×</button>
+  <img id="zoom-img" alt="">
+</div>
+
+<script>
+{
+  // 1) 네비게이션 스크롤 상태
+  const nav = document.getElementById('main-nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // 2) 모바일 햄버거 드로어
+  const burger = document.getElementById('burger');
+  const drawer = document.getElementById('drawer');
+  const setDrawer = (open) => {
+    drawer.classList.toggle('open', open);
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  burger.addEventListener('click', () => setDrawer(!drawer.classList.contains('open')));
+  drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setDrawer(false)));
+
+  // 3) 효도상점 발표 자료 뷰어
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const SLIDES = ["Cover · Do half the hyodo, Kensington does the rest", "Team", "Intent · The product existed, the story didn’t", "Why a receipt?", "Menu → order form → receipt", "Target · A 33-year-old office worker", "Hypotheses", "Core concept · The time gap in a family", "Marketing · Awareness → engagement → conversion", "Social content · Hook ads", "Omnichannel campaign", "How we used AI", "Final output · 3 nights on four sheets of paper", "Expected impact", "Applications", "Closing"];
+  const viewer = document.getElementById('viewer');
+  const track = document.getElementById('v-track');
+  const count = document.getElementById('v-count');
+  const closeBtn = document.getElementById('v-close');
+  const vTitle = document.getElementById('v-title');
+  const DECKS = {
+    hyodo: { title: "Kensington Hyodo Shop", sub: "K-Tour LX Ideathon · Top Excellence Award · Team of 3", label: "Hyodo Shop deck", src: (n) => `slides/slide${n}.jpg`, w: 1280, h: 720, items: SLIDES },
+    guide: { title: "ICOOS Guidebook: Ljubljana", sub: "City guide for first-time travelers to Europe", label: "ICOOS guidebook", src: (n) => `guide/page${n}.jpg`, w: 900, h: 1273,
+      items: ["Cover", "Contents", "About Ljubljana", "Suggested itinerary", "Top sights · Landmarks", "Top sights · Churches", "Squares and parks", "Museums and art centers", "Getting around", "Where to eat 1–2", "Where to eat 3–4", "Shopping list"] },
+    hayoung: { title: "Hayeong Goraboge · Final Presentation", sub: "K-Tour LX Content Marketing Program · Top Excellence Award, 6 teams", label: "Hayeong Goraboge deck", src: (n) => `deck/hayoung/s${n}.jpg`, w: 1280, h: 720,
+      items: ["Cover · Team 1 results report", "Summary · A webzine that got people writing postcards", "Summary · From traffic to sharing", "Contents", "In Jeju, but all you hear is Chinese?", "Topic · The most Jeju thing is Jejueo", "Background · Jejueo is disappearing", "Goal: preserve it. Tool: postcards", "Why postcards?", "First persona · A 27-year-old woman", "The webzine · A Jejueo postcard site", "Same flow on PC and mobile", "More than postcards · Map and interviews", "English page for visitors · Honjeo! Jeju", "AI at every step", "Ads in 3 phases", "Results vs. goals · 6 of 7 met", "Hook ads vs. Jejueo letter ads", "Insight 1 · Top CTR, 0.2-second stays", "Insight 2 · Hook ads off, letter ads on", "The real persona · Women aged 18–24", "Next step · From saving to writing", "Team · Five of us", "Q&A"] },
+    jtb: { title: "Lotte JTB Employee Benefits Proposal", sub: "Money Today corporate project · Grand Prize · Team 1 · 2023", label: "Lotte JTB deck", src: (n) => `deck/jtb/s${n}.jpg`, w: 1280, h: 720,
+      items: ["Cover · Lotte JTB Team 1 benefits proposal", "Contents", "Benefits for the MZ generation", "Mission · Benefits for Gen Z and millennials", "Lotte JTB employee review analysis", "Survey · Popular and unpopular benefits (107 people)", "Interviews with Gen Z and millennials", "Ideas in 4 areas", "Self-development · Bucket lists and certifications", "Self-development · Lotte Cyber Training Center", "Differentiation · At-cost sales and in-house contests", "Differentiation · Lotte Insurance add-ons", "Retention · Subscriptions and living support", "Retention · Social media side gigs", "Retention · Welcome kit", "Generations · Founding day and pre-boarding", "Generations · Lounge spaces", "Generations · Playshop", "Expected impact", "In one line · About ₩1.5M per person", "Q&A", "Thank you"] },
+    kac: { title: "Korea Airports Corporation · Instagram Comics", sub: "Money Today corporate project · Excellence Award · Final proposal", label: "KAC deck", src: (n) => `deck/kac/s${n}.jpg`, w: 1280, h: 720,
+      items: ["Cover · Fairy-tale parody comics", "Contents", "1 Background", "Low awareness and use of domestic airports", "Fairy tales everyone knows", "Why Instagram comics?", "KAC Instagram channel analysis", "Why parody?", "2 Execution", "Content overview", "Storyboard · The Three Little Potis 1", "Storyboard · The Three Little Potis 2", "Storyboard · The Tortoise and the Hare 1", "Storyboard · The Tortoise and the Hare 2", "Samples 1–2", "Samples 3–4", "Samples 5–6", "Samples 7–8", "Samples 9–10", "Next steps · Series and print", "Merch · Undated diary", "Merch · Mini suitcase", "Merch · Travel tips kit", "3 Budget", "Budget · 3 options", "4 Expected impact", "Qualitative goals", "Quantitative goals"] },
+    manwon: { title: "Manwon Jeju · Results", sub: "2026 Jeju Tourism Big Data Competition · Team of 3", label: "Manwon Jeju deck", src: (n) => `deck/manwon/s${n}.jpg`, w: 1280, h: 720,
+      items: ["Cover · Results", "Project overview", "Building the dataset", "Menus at 184 restaurants", "Webzine structure", "The ₩10,000 meal map", "Same menu, up to 25% cheaper", "Launch-day Reel", "Reach of our channels", "Hidden gems posted by users", "Three ways to use it", "Next improvements", "Thank you"] },
+    naver: { title: "Where to Stay in Vancouver: Gastown", sub: "NAVER Travel+ · Episode 10 · Words and photos by Daraming", label: "NAVER Travel+ article", src: (n) => `deck/naver/s${n}.jpg`, w: 900, h: 1273,
+      items: ["History of Gastown · The Steam Clock", "The Steam Clock · Saloons · Safety"] },
+  };
+  let deck = '';
+  const items = () => DECKS[deck].items;
+  const buildDeck = (key) => {
+    if (deck === key) return;
+    deck = key;
+    const D = DECKS[key];
+    vTitle.textContent = D.title;
+    const sub = document.createElement('span');
+    sub.textContent = `${D.sub} · In Korean`;
+    vTitle.appendChild(sub);
+    closeBtn.setAttribute('aria-label', `Close ${D.label}`);
+    track.innerHTML = D.items.map((t, i) => {
+      const n = String(i + 1).padStart(2, '0');
+      return `<figure class="v-slide"><img src="${D.src(n)}" alt="${D.label}, page ${i + 1}: ${t}" width="${D.w}" height="${D.h}" loading="lazy" decoding="async"><figcaption>${n} · ${t}</figcaption></figure>`;
+    }).join('');
+  };
+  let lastFocus = null;
+  const current = () => Math.round(track.scrollLeft / Math.max(track.clientWidth, 1));
+  const update = () => { if (deck) count.textContent = `${Math.min(current() + 1, items().length)} / ${items().length}`; };
+  const go = (i, smooth) => {
+    const n = Math.max(0, Math.min(items().length - 1, i));
+    track.scrollTo({ left: n * track.clientWidth, behavior: smooth && !reduce ? 'smooth' : 'auto' });
+  };
+  const openViewer = (i, key = 'hyodo') => {
+    lastFocus = document.activeElement;
+    buildDeck(DECKS[key] ? key : 'hyodo');
+    viewer.hidden = false;
+    document.body.style.overflow = 'hidden';
+    go(i, false);
+    update();
+    closeBtn.focus();
+  };
+  const closeViewer = () => {
+    viewer.hidden = true;
+    document.body.style.overflow = '';
+    if (lastFocus) lastFocus.focus();
+  };
+  closeBtn.addEventListener('click', closeViewer);
+  document.getElementById('v-prev').addEventListener('click', () => go(current() - 1, true));
+  document.getElementById('v-next').addEventListener('click', () => go(current() + 1, true));
+  track.addEventListener('scroll', update, { passive: true });
+  viewer.addEventListener('click', (e) => { if (e.target === viewer || e.target.classList.contains('v-slide')) closeViewer(); });
+  // 4) 경험 마인드맵 연결선 (넓은 화면에서만)
+  const mm = document.getElementById('mm');
+  const mmSvg = mm.querySelector('.mm-lines');
+  const mmPhoto = mm.querySelector('.mm-photo');
+  const f1 = (n) => n.toFixed(1);
+  const curve = (x1, y1, x2, y2, c, w) => {
+    const mx = (x1 + x2) / 2;
+    return `<path d="M${f1(x1)},${f1(y1)} C${f1(mx)},${f1(y1)} ${f1(mx)},${f1(y2)} ${f1(x2)},${f1(y2)}" stroke="${c}" stroke-width="${w}"/>`;
+  };
+  const drawMap = () => {
+    if (getComputedStyle(mmSvg).display === 'none') { mmSvg.innerHTML = ''; return; }
+    const M = mm.getBoundingClientRect();
+    mmSvg.setAttribute('viewBox', `0 0 ${f1(M.width)} ${f1(M.height)}`);
+    const P = mmPhoto.getBoundingClientRect();
+    const cx = P.left + P.width / 2 - M.left, cy = P.top + P.height / 2 - M.top, r = P.width / 2;
+    let out = '';
+    mm.querySelectorAll('.branch').forEach((b) => {
+      const left = b.classList.contains('left');
+      const c = getComputedStyle(b).getPropertyValue('--c').trim();
+      const H = b.querySelector('.hub').getBoundingClientRect();
+      const hx = (left ? H.right : H.left) - M.left, hy = H.top + H.height / 2 - M.top;
+      const a = Math.atan2(hy - cy, hx - cx);
+      out += curve(cx + r * Math.cos(a), cy + r * Math.sin(a), hx, hy, c, 3);
+      const ox = (left ? H.left : H.right) - M.left;
+      b.querySelectorAll('.leaf').forEach((l) => {
+        const L = l.getBoundingClientRect();
+        out += curve(ox, hy, (left ? L.right : L.left) - M.left, L.top + L.height / 2 - M.top, c, 2);
+      });
+    });
+    mmSvg.innerHTML = out;
+  };
+  const mmObs = new ResizeObserver(drawMap);
+  mmObs.observe(mm);
+  window.addEventListener('load', drawMap);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawMap);
+
+  // 5) 경험 정리표 내용 패널
+  const SHEET = 'sheet.html';
+  const IN_CLAUDE = /(^|\.)claudeusercontent\.com$/.test(location.hostname);
+  const CATS = {
+    plan: { name: "Planning & Execution", c: '#111111' },
+    cust: { name: "Customer Insight", c: '#363636' },
+    comm: { name: "Writing", c: '#545454' },
+    glob: { name: "Global Communication", c: '#737373' },
+  };
+  // Actions → results → skills → relevance. Numbers are never invented: only counts of things actually done.
+  const EXP = {
+    ai: {"cat": "plan", "title": "AI Tools", "meta": "Learned in the K-Tour LX Content Marketing Program and used across projects", "one": "Used 22 AI tools in real projects, from research to launching websites.", "rec": ["Built a STIC prompt chain covering market research, reviews, value proposition, persona and USP", "Built a site clone, a carousel agent chain, a Slack bot and email automation with Claude Code", "Made a short video on Jeju’s wondam (stone fish traps) with Google Flow, Suno and CLOVA Dubbing", "Coded the English webzine Honjeo! Jeju with Claude Code"], "val": [["22", "AI and production tools", "Scale"], ["5 steps", "Prompt chain from research to USP", "Scale"], ["12 → 1", "Concepts explored with Claude, merged into one campaign", "Growth"], ["No-code", "From planning to deployment on Vercel", "Time"]], "cap": ["Prompt design for specific tasks", "Checking and fixing AI output", "No-code web building and automation"], "use": ["Travel products: faster research, personas and USPs", "MICE: automated sign-up pages and emails", "Passenger services: drafts of multilingual notices and FAQs"]},
+    kensington: {"cat": "plan", "title": "Kensington Hyodo Shop", "meta": "K-Tour LX Idea Hackathon · Team lead & PM, team of 3 · Nov 2026", "one": "Merged 12 concepts from a 2-day hackathon into one 3-night campaign and won the Top Excellence Award.", "img": "slides/slide01.jpg", "wide": true, "rec": ["Led a team of 3 as PM through a 2-day hackathon (Nov 11–12, 2026)", "Set the target (single 30-somethings on a first 3-night trip with their parents) from 5 data sources, including a survey of 193 people in their 30s", "Built the campaign around a menu, an order form and a receipt", "Planned a 3-night offline route linking Hallim, Jungmun and Seogwipo"], "val": [["12 → 1", "Concepts merged into one campaign", "Growth"], ["5,887", "Jeju places in the data behind the route and 15 guidebooks", "Scale"], ["Top Excellence", "K-Tour LX Ideathon", "Recognition"]], "cap": ["Focusing the message on one target customer", "Running the team: schedule, roles and decisions", "Choosing and refining AI research"], "use": ["Travel products: seasonal packages with a story", "Hotels and resorts: online-to-onsite campaigns", "MICE: delivering under tight deadlines"], "links": [{"label": "View deck", "slide": 0}]},
+    hayoung: {"cat": "plan", "title": "Hayeong Goraboge", "meta": "Hankyung & E-Land K-Tour LX Content Marketing Program, Cohort 1 · Sep–Nov 2026", "one": "Planned the English edition solo and published 6 pages with the team in 9 days. Won the Top Excellence Award out of 6 teams with 2,965 users, 3x the goal.", "img": "img/hayoung-cover.jpg", "rec": ["Planned and built the English webzine Honjeo! Jeju solo, using Claude Code", "Recruited 7 interviewees, including 3 official institutions, and ran the interviews on site", "Checked every page against a checklist and on mobile; gave the final presentation"], "val": [["7", "Interviewees recruited, incl. 3 institutions", "Network"], ["9 days", "To build and publish 6 pages", "Time"], ["2,965", "Active users (goal: 1,000)", "Growth"], ["171K", "Organic social views (goal: 5,000)", "Growth"]], "cap": ["Recruiting partners and coordinating schedules", "Managing the timeline and QA", "Turning interviews into content"], "use": ["MICE: booking speakers and partners", "Tourism marketing: interview-based brand content", "Travel products: local culture as product stories"], "links": [{"label": "View deck", "slide": 0, "deck": "hayoung"}, {"label": "Visit webzine ↗", "href": "https://lxwebzine.hankyung.com/2026-1/team1/"}, {"label": "Read article (Korean) ↗", "href": "https://www.hankyung.com/article/202610191003O"}]},
+    lottejtb: {"cat": "plan", "title": "Lotte JTB Employee Benefits", "meta": "Money Today corporate project program · Team 1 lead · Aug–Nov 2023", "one": "Led Team 1 to propose 14 employee benefits based on a 107-person survey and 4 employee interviews. Won the Grand Prize.", "img": "img/jtb-cover.jpg", "wide": true, "rec": ["Ran 4 sub-groups, compiled questions for company meetings and wrote the spending plan for ₩1.1M in project funds", "Found gaps in benefits from JobPlanet and Blind employee reviews", "Refined the proposal, down to operating rules, after 2 rounds of company feedback"], "val": [["107", "Survey responses, plus 4 employee interviews", "Network"], ["14", "Benefits proposed in 4 areas", "Scale"], ["₩1.5M", "Approx. annual cost per employee", "Budget"], ["Grand Prize", "Money Today Planning & Marketing Competition", "Recognition"]], "cap": ["Surveys and interviews to find real needs", "Planning with real costs", "Leading 4 sub-groups"], "use": ["Travel products: packages built from survey data", "Incentive travel and MICE: perks and budgets by segment", "B2B proposals backed by data"], "links": [{"label": "View deck", "slide": 0, "deck": "jtb"}]},
+    kac: {"cat": "plan", "title": "Korea Airports Corporation Instagram Comics", "meta": "Money Today corporate project program · Team 2, Group 3 · PR department · Aug–Nov 2023", "one": "Used data on 14 airports to target 8 regional ones, then pitched fairy-tale comics starring the mascot Poti, plus merch. Won the Excellence Award.", "img": "img/kac-cover.jpg", "wide": true, "rec": ["Researched tourist spots near airports, pop-up stores and airplane photo trends", "Wrote fairy-tale parody storyboards, including the Muan Airport episode", "Refined the merch line and rollout plan from company feedback"], "val": [["14 → 8", "Regional airports picked with data (under 400K passengers a year)", "Scale"], ["20 panels", "2 comic episodes by 2 artists, 10 panels each", "Scale"], ["2", "Merch prototypes: postcards and a diary", "Scale"], ["Excellence Award", "Money Today Planning & Marketing Competition", "Recognition"]], "cap": ["Choosing targets with data", "Character and story content", "Turning client feedback into a plan"], "use": ["Airport and airline PR: awareness content for airports and routes", "Tourism marketing: character merch tied to social media", "Social content for public and tourism organizations"], "links": [{"label": "View deck", "slide": 0, "deck": "kac"}]},
+    manwon: {"cat": "cust", "title": "Manwon Jeju", "meta": "2026 Jeju Tourism Data Competition · Team of 3 · Oct–Nov 2026", "one": "Tested the idea that Jeju is expensive against 6 price reports, then mapped 227 places with meals for ₩10,000 or less.", "img": "img/manwon-cover.jpg", "rec": ["Analyzed 6 reports on restaurant prices in Jeju", "Picked good-value places from Kakao Map reviews, which have fewer paid posts", "Promoted the webzine with Instagram Reels"], "val": [["6", "Price reports analyzed", "Scale"], ["2.2%", "Rise in meal prices over a year, lower than people assume", "Growth"], ["227", "184 restaurants and 43 cafés", "Scale"], ["+28%", "Higher webzine visit rate after the Reels push", "Growth"]], "cap": ["Testing assumptions with data", "Vetting sources", "Driving traffic with short video"], "use": ["Travel products: budget food and route curation", "Tourism marketing: a better destination image through data", "Passenger services: practical tips for arriving travelers"], "links": [{"label": "View deck", "slide": 0, "deck": "manwon"}, {"label": "Visit webzine ↗", "href": "https://jaehyunsong77.github.io/manwon-jeju/"}]},
+    icoos: {"cat": "cust", "title": "ICOOS Marketing Crew", "meta": "ICOOS, semi-package tours to Europe · Social media marketing crew · Mar–Aug 2024", "one": "With the crew, filled all 280 seats across 7 tour groups and made city guidebooks for 6 countries.", "img": "img/exp/icoos.jpg", "rec": ["Promoted tours with 20 posts on Everytime, a campus community app, and 1,000 flyers", "Made city guidebooks for first-time travelers to Europe, covering 6 countries", "Planned and led the Europe Dreamers kickoff event and ran a suitcase-packing booth"], "val": [["280", "Seats filled across 7 groups (100%)", "Scale"], ["6", "Countries covered by the guidebooks", "Scale"], ["1,000", "Flyers handed out, plus 20 online posts", "Scale"], ["6 months", "Crew activity", "Time"]], "cap": ["Online and offline promotion", "Guides for first-time travelers", "Event planning and on-site operations"], "use": ["Tour operators: promoting group tours", "MICE and events: kickoffs and info sessions", "Travel products: pre-departure guides"], "links": [{"label": "View guidebook (Ljubljana)", "slide": 0, "deck": "guide"}, {"label": "View PDF ↗", "href": "files/icoos-guidebook-ljubljana.pdf", "file": true}]},
+    pretty: {"cat": "cust", "title": "FreeT Canada Ambassador", "meta": "Local reporter · Apr–Dec 2025", "one": "Made 6 Instagram carousels for international students in Canada and was named Outstanding Ambassador for July 2025.", "img": "img/exp/pretty-cert.jpg", "fit": "contain", "rec": ["Covered mobile plans and daily-life tips for international students", "Made carousels for the blog and Instagram, such as a Québec travel story and an eSIM setup review", "Gave product feedback and marketing ideas based on my own use"], "val": [["6", "Carousel posts", "Scale"], ["Outstanding", "Outstanding Ambassador, July 2025 (CAD $50 reward)", "Recognition"], ["Cohort 1", "Completion certificate (Nov 27, 2025)", "Recognition"], ["9 months", "As a local reporter", "Time"]], "cap": ["Finding insights in real user experience", "Explaining complex info simply", "Marketing ideas from a local view"], "use": ["Outbound travel: local phone and living info", "Passenger services: pre-departure guides", "Tourism marketing: review content"], "links": [{"label": "Read my post (Korean) ↗", "href": "https://m.blog.naver.com/touram0701/223929480219"}]},
+    wishes: {"cat": "cust", "title": "Wishes", "meta": "Startup marketing assistant, Cohort 2 · Oct 2023–Jan 2024", "one": "Grew followers by 400 in one week with relatable Reels that drew 35K views.", "img": "img/exp/wishes.jpg", "rec": ["Developed a wish-granting merch concept for women in their teens and 20s", "Designed merch and packaging, including talismans, keyrings, stickers and calendars", "Ran GA analysis and app usability tests, and pitched vegan and upcycling brands as partners"], "val": [["35K", "Views on story-driven Reels", "Growth"], ["+400", "Followers in one week", "Growth"], ["9", "Brands pitched for partnerships", "Network"], ["3 tiers", "Merch sets by group size (1,000, 300, 4)", "Scale"]], "cap": ["Story-driven marketing", "Moving fast at a startup", "Partnership pitches"], "use": ["Tourism merch and souvenirs", "Launch campaigns for new products", "Packages sized for corporate clients"]},
+    mysns: {"cat": "comm", "title": "My Social Channels", "meta": "2 Instagram accounts and 1 blog, run solo", "one": "One Reel from a 491-follower account reached 3.68M views, and my channels total 7.7M+ views.", "rec": ["Plan, film, edit and analyze all content myself", "@korean_with_ram: Reels showing real Korea to international viewers", "@da._.raming: travel guide Reels from 48 cities in 18 countries", "Naver Blog: practical travel info people search for"], "val": [["7.7M+", "Total views, 3 channels", "Scale"], ["3.68M", "Top Reel (491-follower account)", "Growth"], ["0.39% → 3.43%", "Follow rate on Jeju content, about 9x", "Growth"], ["144K", "Blog visits (2,151 subscribers)", "Scale"]], "cap": ["Content people search for and save", "Short-form filming and editing", "Reading performance data"], "use": ["Tourism marketing: short video and blog content", "Travel product promotion: search-led content", "Promoting Korea to international audiences"], "links": [{"label": "@korean_with_ram ↗", "href": "https://www.instagram.com/korean_with_ram/"}, {"label": "@da._.raming ↗", "href": "https://www.instagram.com/da._.raming/"}, {"label": "Naver Blog ↗", "href": "https://blog.naver.com/touram0701"}]},
+    article: {"cat": "comm", "title": "Korea Economic Daily Feature", "meta": "Intern reporter, K-Tour LX Program · Oct 19, 2026", "one": "Set up and wrote an interview feature on a Moseulpo bookstore that keeps Jejueo alive, published in The Korea Economic Daily.", "img": "img/article-cover.jpg", "rec": ["Booked and interviewed Shin Eui-ju, owner of the independent bookstore Another Page", "Wrote and revised the feature “Grandmother Told It, Mother Wrote It Down, Granddaughter Passed It On” (Oct 2026)"], "val": [["1", "Feature in The Korea Economic Daily", "Recognition"], ["5", "Intern reporters on the shared byline", "Network"]], "cap": ["Booking interviews and preparing questions", "Turning reporting into a news story"], "use": ["Tourism PR: press releases and features", "MICE: event stories and coverage", "Brand content: interview features"], "links": [{"label": "Read article (Korean) ↗", "href": "https://www.hankyung.com/article/202610191003O"}]},
+    naver: {"cat": "comm", "title": "NAVER Travel+", "meta": "Travel+ content provider, Cohort 16 · Pen name Daraming · Jan–Dec 2025", "one": "After a strong mid-term review, Travel+ asked me to post every week instead of every two weeks.", "img": "img/exp/naver-mail.jpg", "fit": "contain", "rec": ["Published regular local travel stories on Vancouver, Calgary, Montréal, New York and more", "Wrote the series Where to Stay in Vancouver?, covering history, sights, food, transport, safety and groceries", "Picked topics from trends and search keywords", "Received an official email (Sep 18, 2025) praising my coverage of lesser-known places and proposing weekly posts"], "val": [["2x", "Publishing frequency, biweekly to weekly", "Scale"], ["27", "Episodes published in 2025", "Scale"], ["Outstanding", "Outstanding member (internal review)", "Recognition"]], "cap": ["Writing to platform guidelines", "Search-led topic planning", "Meeting regular deadlines"], "use": ["Regular content for travel products", "Destination guides", "Content for travel platforms"], "links": [{"label": "Read my article (Ep. 10, Gastown)", "slide": 0, "deck": "naver"}]},
+    brunch: {"cat": "comm", "title": "Travel Essays on Brunch", "meta": "Book project “Hello, My Travels Are Filled with People” · Proposal Jun 2026 · Series Aug–Sep 2026", "one": "Wrote a book proposal about the people I met traveling alone, and published 8 essays from it on Brunch.", "img": "img/book-cover.jpg", "fit": "contain", "rec": ["Built the proposal on one idea: you can search for places, but not for people", "Outlined chapters around people I met in Canada, the US, South America and Mexico", "Wrote about Grandma Helen, who gave me a train ticket on my birthday, and a man in Mexico who drove me to the airport", "Published 8 essays in the series “I Remember People, Not Places” (Aug–Sep 2026)"], "val": [["8", "Essays published on Brunch", "Scale"], ["3", "Competing books compared", "Scale"], ["48 cities", "In 18 countries over 4 years of solo travel", "Time"]], "cap": ["Turning experience into stories", "Defining the reader and the angle", "Promotion plan across social media, communities and book fairs"], "use": ["Travel products: storytelling and travelogues", "Tourism marketing: people-focused stories", "MICE and events: promotion through attendee stories"], "note": "Essays from the book appear on Brunch first.", "links": [{"label": "Read on Brunch (Korean) ↗", "href": "https://brunch.co.kr/@5696c18d0c5f41d"}]},
+    honjeo: {"cat": "glob", "title": "Honjeo! Jeju", "meta": "English edition of Hayeong Goraboge · Planned and built solo · Oct 2026", "one": "Built an English webzine with Claude Code that adds 39 Jejueo phrases to 32 K-drama and K-pop spots.", "img": "img/honjeo-cover.jpg", "rec": ["Planned and built the webzine solo for international visitors", "Created a 7-stop K-drama route, a map of 25 K-pop spots and a list of 29 K-beauty stores", "Wrote a Jejueo phrasebook for travelers (7 situations, 9-page PDF)", "Coded the site with Claude Code"], "val": [["39", "Jejueo phrases across 32 K-culture stops", "Scale"], ["77", "Phrasebook expressions (71 to say, 6 to recognize)", "Scale"], ["286", "Global active users (goal: 100)", "Growth"]], "cap": ["Content designed for international visitors", "Travel writing in English", "No-code web building with AI"], "use": ["Inbound travel: K-culture routes for visitors", "Passenger services: multilingual guidance", "MICE: info pages for overseas attendees"], "links": [{"label": "Visit webzine ↗", "href": "https://lxwebzine.hankyung.com/2026-1/team1/en/"}]},
+    vic: {"cat": "glob", "title": "VIC Vancouver", "meta": "Studied in Vancouver, Canada · Mar–Dec 2025", "one": "Studied in Vancouver for about 9 months, led an English city tour for classmates and earned a diploma.", "img": "img/exp/vic.jpg", "rec": ["Planned a tour through Chinatown and Gastown, including restaurants I found myself", "Wrote and rehearsed an English script, then led the tour for classmates from many countries"], "val": [["~9 months", "Studying in English", "Time"], ["2", "Neighborhoods on the tour (Chinatown, Gastown)", "Scale"], ["Diploma", "Customer Service Professional (Oct 17, 2025)", "Recognition"]], "cap": ["Guiding and explaining in English", "Planning routes from a visitor’s view", "Cross-cultural communication"], "use": ["Inbound and outbound tour planning", "Passenger services: English-language support", "MICE: tours and programs for overseas guests"]},
+    ciee: {"cat": "glob", "title": "CIEE Seoulmate", "meta": "CIEE Seoul · Seoulmate intern · Aug–Dec 2024, Mar–Jul 2026", "one": "Supported US exchange students and ran the official social accounts over two terms. A bilingual post set the channel record at 110 likes.", "img": "img/exp/ciee-cert.jpg", "fit": "contain", "rec": ["Helped US exchange students at Yonsei University settle in through a buddy program and language mentoring", "Ran the official social accounts and made carousels and Reels in Korean and English", "Made the English carousel Advantages of Seoul Mate (Oct 2024); a Mangwon Market tour was featured on the CIEE Seoul account (May 2026)"], "val": [["110", "Likes on a bilingual post, a channel record", "Recognition"], ["2 terms", "Internships completed", "Scale"], ["Certificate", "Certificate of Internship, Fall 2024", "Recognition"], ["100%", "Work done in English", "Network"]], "cap": ["Working in English", "Content for international audiences", "Cross-cultural coordination"], "use": ["Inbound tourism: programs for international guests", "Passenger services: helping international travelers", "Tourism marketing: Korean and English social media"], "links": [{"label": "See it on CIEE Seoul’s account ↗", "href": "https://www.instagram.com/p/DYEhjHOEwqL/"}, {"label": "See my English carousel ↗", "href": "https://www.instagram.com/p/DAnA2lDvgGg/"}]},
+    seoulx: {"cat": "glob", "title": "Seoul X Seoul Bucket Mate", "meta": "Seoul Bucket Mate, Cohort 2 · Korean mentor · Jul–Aug 2026", "one": "Made 9 short videos showing Seoul through international friends’ first visits, with 60K+ total views.", "img": "img/exp/seoulx-assembly.jpg", "zoom": "img/exp/seoulx-assembly-full.jpg", "rec": ["Mentored international friends in Korean while working through their Seoul bucket lists together", "Planned and filmed short videos with English subtitles, including the series Korean Gen Z Slang", "Co-posted a K-slang Reel with @seoulx.korea and appeared in the Cohort 2 meetup post"], "val": [["60K+", "Views across 9 short videos", "Scale"], ["21K", "Top video: a first visit to N Seoul Tower", "Growth"], ["186", "Likes on the K-slang Reel co-posted with @seoulx.korea", "Recognition"]], "cap": ["Seeing places through a visitor’s eyes", "Running a series", "Short video with English subtitles"], "use": ["Short video for inbound tourism", "Seoul and regional routes for visitors", "Social media for tourism organizations"], "links": [{"label": "Watch the video ↗", "href": "https://www.instagram.com/reel/Db23cZCx11E/"}, {"label": "See it on Seoul X’s account ↗", "href": "https://www.instagram.com/p/DcaQgAxErua/"}]},
+    teacher: {"cat": "glob", "title": "Korean Language Instructor", "meta": "Korean teacher at Sinchon Yeongjae Academy (current) · High school Korean instructor at a college-prep academy (previously)", "one": "Built a class of 100 high school students, and now teach Korean to Chinese-speaking learners with lesson pages built with AI.", "img": "img/exp/teacher.jpg", "wide": true, "rec": ["Teach Korean to Chinese-speaking students while completing the Korean Language Teacher Level 2 course", "Build each lesson as a web page with AI and share it by link: 3 for TOPIK prep, 2 on holiday culture, 1 news reading", "Added auto-grading, answer sheets, timers, vocab quizzes and audio to Korean–Chinese materials", "Moved from teaching assistant to high school Korean instructor, teaching classical poetry and taking speech classes to improve my lectures"], "val": [["100", "Students as a high school instructor, through referrals and my own outreach", "Scale"], ["6", "Lesson web pages built with AI", "Scale"], ["600", "Words in a 30-day TOPIK intermediate vocab page", "Scale"]], "cap": ["Explaining hard material simply", "Making learner-specific materials fast with AI", "Building relationships that bring students back"], "use": ["Passenger and tourism services: multilingual guidance", "MICE: attendee info pages and pre-event materials", "Travel products: materials for customer consultations"]},
+  };
+  const exp = document.getElementById('exp');
+  const expCard = document.getElementById('exp-card');
+  const expBody = document.getElementById('exp-body');
+  const expClose = document.getElementById('exp-close');
+  let expLast = null;
+  const esc = (s) => String(s).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+  const lis = (arr) => arr.map((t) => `<li>${esc(t)}</li>`).join('');
+  const openExp = (id) => {
+    const d = EXP[id];
+    if (!d) return;
+    const cat = CATS[d.cat];
+    expCard.style.setProperty('--c', cat.c);
+    const hi = (s) => String(s).split(/(\+?\b\d(?:[\d.,]*\d)?(?:[KM]\b)?\+?(?:%|x\b)?)/g).map((p, i) => (i % 2 ? `<b>${esc(p)}</b>` : esc(p))).join('');
+    const col = (cls, title, inner) => `<div class="ef-col${cls}"><h4>${title}</h4>${inner}</div>`;
+    const flow = [];
+    if (d.rec) flow.push(col('', 'Actions', `<ul>${lis(d.rec)}</ul>`));
+    if (d.val) flow.push(col(' val', 'Results', `<ul class="ef-val">${d.val.map(([n, t, k]) => `<li><b>${esc(n)}</b><span>${esc(t)}</span>${k ? `<i>${esc(k)}</i>` : ''}</li>`).join('')}</ul>`));
+    if (d.cap) flow.push(col('', 'Skills', `<ul>${lis(d.cap)}</ul>`));
+    if (d.use) flow.push(col(' use', 'Relevant to', `<ul>${lis(d.use)}</ul>`));
+    const links = (d.links || []).filter((l) => !(l.file && IN_CLAUDE)).map((l) => (l.slide !== undefined
+      ? `<button class="primary" type="button" data-slide="${esc(l.slide)}"${l.deck ? ` data-deck="${esc(l.deck)}"` : ''}>${esc(l.label)}</button>`
+      : `<a${l.file ? '' : ' class="primary"'} href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.label)}</a>`));
+    const icls = [d.wide ? 'wide' : '', d.fit === 'contain' ? 'contain' : ''].filter(Boolean).join(' ');
+    const img = d.img ? `<button class="exp-img" type="button" data-zoom="${esc(d.zoom || d.img)}" aria-label="Enlarge photo"><img src="${esc(d.img)}" alt=""${icls ? ` class="${icls}"` : ''}></button>` : '';
+    expBody.innerHTML = `<div class="exp-top${d.img ? '' : ' noimg'}">${img}<div><span class="exp-cat">${esc(cat.name)}</span><h3 class="exp-title" id="exp-title">${esc(d.title)}</h3><p class="exp-meta">${esc(d.meta)}</p><p class="exp-one">${hi(d.one)}</p></div></div><div class="exp-flow">${flow.join('<span class="ef-arrow" aria-hidden="true"></span>')}</div>${d.note ? `<p class="exp-note">${esc(d.note)}</p>` : ''}${links.length ? `<div class="exp-links">${links.join('')}</div>` : ''}`;
+    expLast = document.activeElement;
+    exp.hidden = false;
+    document.body.style.overflow = 'hidden';
+    expCard.scrollTop = 0;
+    expClose.focus();
+  };
+  const closeExp = () => {
+    exp.hidden = true;
+    document.body.style.overflow = '';
+    if (expLast) expLast.focus();
+  };
+  expClose.addEventListener('click', closeExp);
+  exp.addEventListener('click', (e) => { if (e.target === exp) closeExp(); });
+  const zoom = document.getElementById('zoom');
+  const zoomImg = document.getElementById('zoom-img');
+  let zoomLast = null;
+  const openZoom = (src) => { zoomLast = document.activeElement; zoomImg.src = src; zoom.hidden = false; document.getElementById('zoom-close').focus(); };
+  const closeZoom = () => { zoom.hidden = true; zoomImg.removeAttribute('src'); if (zoomLast) zoomLast.focus(); };
+  zoom.addEventListener('click', closeZoom);
+
+  // 6) 클릭 연결: 발표 자료(data-slide)와 경험 정리표 패널(data-exp)
+  document.addEventListener('click', (e) => {
+    const z = e.target.closest('[data-zoom]');
+    if (z) { openZoom(z.dataset.zoom); return; }
+    const s = e.target.closest('[data-slide]');
+    if (s) { exp.hidden = true; openViewer(parseInt(s.dataset.slide, 10) || 0, s.dataset.deck); return; }
+    const x = e.target.closest('[data-exp]');
+    if (x) openExp(x.dataset.exp);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (!zoom.hidden) closeZoom(); else if (!exp.hidden) closeExp(); else if (!viewer.hidden) closeViewer(); else setDrawer(false);
+      return;
+    }
+    if (viewer.hidden) return;
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(current() - 1, true); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(current() + 1, true); }
+  });
+}
+</script>
+</body>
+</html>
